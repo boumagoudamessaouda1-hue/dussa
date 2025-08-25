@@ -1,0 +1,62 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fdf2f8;
+  color: #333;
+}
+
+nav {
+  background: linear-gradient(90deg,#d63384,#f06292);
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  transition: 0.3s;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: white;
+  bottom: -5px;
+  left: 0;
+  transition: 0.3s;
+}
+
+nav a:hover::after { width: 100%; }
+nav a:hover { transform: translateY(-3px); color: #ffe6f0; }
+select[name="wilaya"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+select[name="wilaya"]:hover {
+  border-color: #28a745;
+  box-shadow: 0px 0px 5px rgba(40, 167, 69, 0.3);
+}
+
+select[name="wilaya"]:focus {
+  outline: none;
+  border-color: #218838;
+  box-shadow: 0px 0px 8px rgba(33, 136, 56, 0.4);
+}
